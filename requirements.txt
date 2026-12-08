@@ -1,0 +1,4 @@
+numpy
+sounddevice
+WMI
+pywin32
